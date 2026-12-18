@@ -1,0 +1,77 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: #acced2;
+  background-image: url("https://i.pinimg.com/1200x/c7/c8/5d/c7c85d4518e92d05a39f9e3f23edb558.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.birthday-card {
+  position: relative;
+  width: 395px;
+  height: 495px;
+  border: 10px solid #1c2a2e;
+  margin: 60px auto 0 auto;
+  box-shadow: inset 10px 0px 15px 0px rgba(0, 0, 0, 0.1);
+  background-color: #191919;
+}
+.birthday-card .text {
+  width: 80%;
+  height: 80%;
+  margin: auto;
+  font-family: "Playfair Display", serif;
+}
+.birthday-card .text > p {
+  font-size: 1.1em;
+  color: #ded9d9;
+  list-style: 1.4;
+}
+.birthday-card .cover-outer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  margin: -10px 0 0 -10px;
+  border: 10px solid #1c2a2e;
+  overflow: hidden;
+  backface-visibility: hidden;
+  transform-style: preserve-3d;
+  transform-origin: 0% 50%;
+  transform: perspective(800px) rotateY(0deg);
+  transition: all 0.8s ease-in-out;
+}
+.birthday-card .cover-outer img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  box-shadow: 0px 6px 11px 7px rgba(0, 0, 0, 0.22);
+  border-radius: 5px;
+}
+.birthday-card .cover-inner {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: 10px solid #1c2a2e;
+  background-color: #1c2a2e;
+  margin: -10px 0 0 -10px;
+  backface-visibility: visible;
+  filter: drop-shadow(2px 2px 4px rgba 0, 0, 0, 0.5);
+  transform-style: preserve-3d;
+  transform-origin: 0% 50%;
+  transform: perspective(800px) rotateY(0deg);
+  transition: all 0.8s ease-in-out;
+  overflow: hidden;
+}
+.birthday-card .cover-inner img {
+  transform: rotateY(170deg);
+}
+
+.birthday-card:hover .cover-outer {
+  transform: perspective(800px) rotateY(-170deg);
+}
+.birthday-card:hover .cover-inner {
+  transform: perspective(800px) rotateY(-170deg);
+  box-shadow: 7px 0 5px 0 rgba(0, 0, 0, 0.13), inset 2px 0px 15px 0px rgba(0, 0, 0, 0.1);
+}/*# sourceMappingURL=style.css.map */
